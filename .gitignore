@@ -1,0 +1,6 @@
+pycache/
+*.py[cod]
+pycache/
+*.pyc
+.venv/
+venv/
