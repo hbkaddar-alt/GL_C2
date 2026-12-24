@@ -1,0 +1,10 @@
+Instance;Categorie;n_tests;m_exigences;OPT_BB;Cout_Chvatal;Ecart_pct;Temps_Chvatal_ms;Temps_BB_ms;Mem_Chvatal_Ko;Mem_BB_Ko;Noeuds_BB;Developpes_BB;Elagues_R1;Elagues_R2
+Enonce_7x6;Reference;7;6;9;9;0.0;0.014;0.063;1.64;11.38;10;4;0;2
+Petite_5x8;Petite;5;8;57;57;0.0;0.009;0.065;1.89;10.72;4;3;0;1
+Petite_8x10;Petite;8;10;19;19;0.0;0.016;0.042;2.34;9.46;3;2;0;1
+Petite_10x12;Petite;10;12;12;12;0.0;0.011;0.071;2.35;12.3;5;3;0;2
+Realiste_12x15;Petite_Realiste;12;15;17;17;0.0;0.019;0.18;2.4;21.01;17;5;0;7
+Moyenne_20x25;Moyenne;20;25;43;55;27.91;0.037;0.555;4.46;45.19;40;13;0;26
+Moyenne_30x40;Moyenne;30;40;17;19;11.76;0.067;2.604;5.54;130.06;157;28;0;113
+Grande_100x120;Grande;100;120;14;15;7.14;0.792;643.565;17.33;4262.58;3528;157;0;3366
+Grande_200x250;Grande;200;250;13;13;0.0;3.805;75235.036;28.36;388547.82;182138;3808;0;178325
