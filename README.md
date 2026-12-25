@@ -4,45 +4,45 @@
 
 Ce projet consiste à implémenter et comparer deux approches de résolution d'un problème de couverture des exigences :
 
-- **P3 :** Algorithme glouton de Chvátal.
-- **P4 :** Algorithme exact Branch and Bound.
+ P3 : Algorithme glouton de Chvátal.
+ P4 : Algorithme exact Branch and Bound.
 
 Une interface web développée avec Streamlit permet de saisir les données, d'exécuter les deux algorithmes et de comparer leurs résultats.
 
 ## 2. Informations du groupe
 
-- **Groupe :** GL 3
+ Groupe : GL 3
 
 ### Membres du groupe
 
-1. Boudjada Afaf
-2. Ismail Chemsedhiaa
-3. Douha Douaa
-4. Chouiref Mohamed Tahar
-5. Kaddar Hibat Allah
-6. Adem Zahia
-7. Mokadem Maria
+. Boudjada Afaf
+. Ismail Chemsedhiaa
+. Douha Douaa
+. Chouiref Mohamed Tahar
+. Kaddar Hibat Allah
+. Adem Zahia
+. Mokadem Maria
 
 ## 3. Application en ligne
 
 L'application est déployée sur Streamlit Community Cloud :
 
-**Lien :** https://gl-c2-project.streamlit.app/
+ Lien : https://gl-c2-project.streamlit.app/
 
 Elle permet de :
-- Choisir un exemple ou saisir des données personnalisées.
-- Exécuter l'algorithme de Chvátal (P3).
-- Exécuter l'algorithme Branch and Bound (P4).
-- Comparer les coûts et les solutions obtenues.
-- Consulter les statistiques de l'exécution.
+ Choisir un exemple ou saisir des données personnalisées.
+ Exécuter l'algorithme de Chvátal (P3).
+ Exécuter l'algorithme Branch and Bound (P4).
+ Comparer les coûts et les solutions obtenues.
+ Consulter les statistiques de l'exécution.
 
 ## 4. Technologies utilisées
 
-- **Python :** langage de programmation principal.
-- **Streamlit :** création de l'interface web.
-- **Pandas :** manipulation et affichage des données expérimentales.
-- **Matplotlib :** visualisation graphique des résultats expérimentaux.
-- **Git et GitHub :** gestion des versions et collaboration.
+ Python : langage de programmation principal.
+ Streamlit : création de l'interface web.
+ Pandas : manipulation et affichage des données expérimentales.
+ Matplotlib : visualisation graphique des résultats expérimentaux.
+ Git et GitHub : gestion des versions et collaboration.
 
 ## 5. Structure du projet
 
