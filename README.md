@@ -64,7 +64,13 @@ projet_GL_C2/
 │   └── fichiers de tests
 │
 └── p5_experiments/
-    └── experiences.py
+    ├── __init__.py
+    ├── experiences.py
+    ├── resultats_p5.csv
+    ├── courbe_ecart_p5.png
+    ├── courbe_memoire_p5.png
+    ├── courbe_noeuds_p5.png
+    └── courbe_temps_p5.png
 ```
 
 ## 6. Installation (Windows PowerShell)
@@ -108,6 +114,12 @@ py p5_experiments/experiences.py
 ```
 
 Ces expériences permettent d'étudier le comportement et les performances des algorithmes sur différentes instances.
+
+Les résultats sont enregistrés dans le fichier `resultats_p5.csv` et représentés graphiquement à travers quatre courbes :
+  Temps d'exécution des algorithmes.
+  Mémoire utilisée par chaque algorithme.
+  Nombre de nœuds visités par Branch and Bound.
+  Écart en pourcentage entre le coût de Chvátal et la solution optimale obtenue par Branch and Bound.
 
 ## 10. Gestion des versions
 
